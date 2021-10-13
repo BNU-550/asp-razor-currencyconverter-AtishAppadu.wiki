@@ -22,8 +22,9 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/tree/master
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/Currency%20converter%20with%20Name.png
 
+currency converter with inputs.png
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
