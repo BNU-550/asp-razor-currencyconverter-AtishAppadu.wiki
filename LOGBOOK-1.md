@@ -21,11 +21,12 @@ https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/N
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/tree/master
+https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/tree/master 
 
-https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/Currency%20converter%20with%20Name.png
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/Currency%20converter%20with%20Name.png)
 
-https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/currency%20converter%20with%20inputs.png
+
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/master/currency%20converter%20with%20inputs.png)
 
 ## Question 3 (2 markS)
 
