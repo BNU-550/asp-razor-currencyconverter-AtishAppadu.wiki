@@ -7,13 +7,13 @@ Git is a software that tracks changes in any set files normally used for program
 
 2. What is commit, push and pull
 
-## Commit: 
+# Commit: 
 Committing is the process which records the most recent changes made to the repository. Commits are done locally. 
 
-## Push: 
+# Push: 
 Pushing sends the recent commit history from the local repository to Github. if there is only one person working on a repository then pushing is simple compared to when there are multiple of others working on a repository which means that its has to be pulled before pushing.
 
-## Pull:
+# Pull:
 A pull grabs any changes made from the GitHub repository and merges them into your local repo. 
 
 
