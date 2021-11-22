@@ -2,7 +2,21 @@
 
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
+
+Git is a software that tracks changes in any set files normally used for programmers to work collaboratively and uploading their source code. The goal of git is to provide speed, data integrity and support for workflows. 
+
 2. What is commit, push and pull
+
+## Commit: 
+Committing is the process which records the most recent changes made to the repository. Commits are done locally. 
+
+## Push: 
+Pushing sends the recent commit history from the local repository to Github. if there is only one person working on a repository then pushing is simple compared to when there are multiple of others working on a repository which means that its has to be pulled before pushing.
+
+## Pull:
+A pull grabs any changes made from the GitHub repository and merges them into your local repo. 
+
+
 3. What is clone
 4. What is branching
 5. What is a pull request
