@@ -34,18 +34,21 @@ Issues lets your track your work on github, where development happens. When you 
 
 ### Minification
 
-Minification is the process of minimizing code and markup in your web pages and script files. It's one of the main methods used to reduce load times and bandwidth usage on websites. Minification improves site speed and accessibility, directly translating into a better user experience.
+Minification is the process of minimizing code and mark-up in your web pages and script files. It's one of the main methods used to reduce load times and bandwidth usage on websites. Minification improves site speed and accessibility, directly translating into a better user experience.
 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is useful because of the ability to make the website responsive and focuses on simplifying the development of the web pages. The Bootstrap grid system is based on 12 columns across a page. These columns can be used singly or grouped together, however Rows must be created to group the columns together. 
+
+
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+To build an own user registration and login system will be extremely hard as you have to store everything in the database. You will need email verification and reset-password features for that you might need to generate and store a temporary token that is used to activate an account or to reset it. The major issue of building it from scratch is having the risk to leak private emails and password if something goes wrong, it will be extremely damaging to the customers that is using the service. 
+In conclusion: it is better to use a third party system such as SimpleLogin just to collect basic user information, email and password with an avatar, It will be triple the amount of work to set up an own user registration and login system.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -55,7 +58,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+The question mark is a compact form of a if-else statement that also returns a value. 
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
