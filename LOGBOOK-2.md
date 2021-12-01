@@ -35,7 +35,6 @@ Screenshot your code and working UI where appropriate
 
 [https://github.com/BNU-550/asp-razor-movies-AtishAppadu/tree/master]
 
-![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/issues/2#issue-1068277675)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
