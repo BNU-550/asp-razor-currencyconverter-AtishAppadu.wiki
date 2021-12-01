@@ -33,7 +33,35 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate 
 
-[https://github.com/BNU-550/asp-razor-movies-AtishAppadu/tree/master]
+[https://github.com/BNU-550/asp-razor-movies-AtishAppadu/tree/master] 
+
+### HomePage 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20Homepage%20.png)
+
+### Add A Movie 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20Add%20a%20Movie%20.png) 
+
+### Favourite Movie List 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20movie%20list%20.png) 
+
+### Edit page 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20Edit%20CRUD%20Page.png) 
+
+### Details page 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20Details%20CRUD%20page%20.png)
+
+### Delete Page 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20Delete%20CRUD%20page%20.png) 
+
+### CRUD code
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/MVC%20CRUD%20Code.png) 
+
+
+
+
+
+
+
 
 
 ## Task 3 Razor Pages Contoso (10 marks)
