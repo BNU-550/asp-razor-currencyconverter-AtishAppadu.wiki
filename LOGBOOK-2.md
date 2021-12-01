@@ -18,8 +18,6 @@ Screenshot your code and working UI where appropriate
 *Github link*
 [https://github.com/BNU-550/asp-mvc-movies-AtishAppadu/tree/master]
 
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
  
 ## Task 2 MVC Movies (8 Marks)
 
