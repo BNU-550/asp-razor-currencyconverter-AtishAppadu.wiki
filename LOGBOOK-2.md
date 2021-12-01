@@ -33,7 +33,7 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
+Screenshot your code and working UI where appropriate 
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
