@@ -13,7 +13,25 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded the model 
 4. Added your 3 favourite movies
 
-Screenshot your code and working UI where appropriate
+Screenshot your code and working UI where appropriate 
+
+### Homepage 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razer%20movie%20page%201%20(Name).png)
+
+### Add A movie 
+![]( https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razor%20Add%20a%20movie%20.png)
+
+### Details a movie 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razor%20Details%20page%20.png)
+
+### Edit a movie 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razor%20Edit%20page%20.png) 
+
+### Delete a movie 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razor%20Delete%20page%20.png)
+
+### Movie List 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-AtishAppadu/blob/main/Razor%20Movie%20List%20.png) 
 
 *Github link*
 [https://github.com/BNU-550/asp-mvc-movies-AtishAppadu/tree/master]
@@ -59,31 +77,7 @@ Screenshot your code and working UI where appropriate
 
 
 
-
-
-
-
-
-## Task 3 Razor Pages Contoso (10 marks)
-
-Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
-
-ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
-
-Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database
-
-Use test data where the first five student names are people you know.
-
-Screenshot your code and working UI where appropriate
-
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
-
-## Task 4 MVC Contoso (10 marks)
+## Task 3 MVC Contoso (10 marks)
 
 Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
